@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  vite:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - /d/rct/react-docccker:/app
+    working_dir: /app
+    command: npm run dev -- --host
